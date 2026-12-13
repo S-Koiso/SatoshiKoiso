@@ -23,7 +23,7 @@ css: custom.css
   - Teaching Assistant | School of Pharmacy | HEOR DS 520: Comparative Effectiveness, Causal Inference, and Real-World Data (Winter 2027) | Dr. Anirban Basu & Leana de la Torre
 
 - Special topic lecture: Regression methods for health care cost and resource utilization
-  - Teaching Assistant | School of Pharmacy | Jan 2026 | Prof. Anirban Basu & Prof. Noemi Kreif
+  - Teaching Assistant | School of Pharmacy | Jan 2026 | Dr. Anirban Basu & Dr. Noemi Kreif
 
 
 <center><hr style="width:0%"></center>
