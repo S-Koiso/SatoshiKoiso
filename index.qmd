@@ -93,7 +93,7 @@ In the future, I aspire to two intertwined roles:
 I am a strong believer in the power of diversity, equity, and inclusion, and have supported this commitment outside my professional work, including serving as a scientific committee member of [the R for Health Techonology Assessment in Low- and Middle-Income Countries chapter](https://r-hta-in-lmics.github.io/), and completing [a solo cycling fundraising ride along Route 66](https://readyfor.jp/projects/bike_r66) to support family and community health efforts in Nigeria. My aspiration is to help build a world where everyone, regardless of where they live or how readily their voice is currently heard, can pursue their fullest, healthiest life.
 
 ### Experience
-- Research Intern, Health Division, Directorate for Employment, Labour, and Social Affairs, Organisation for Economic Co-operation and Development (OECD), Paris, France
+- Research Intern/Consultant, Health Division, Directorate for Employment, Labour, and Social Affairs, Organisation for Economic Co-operation and Development (OECD), Paris, France
 - Research Specialist, Medical Practice Evaluation Center, Massachusetts General Hospital, Boston, MA
 - Research Consultant, International Food Policy Research Institute
 - Graduate Student Researcher, Center for Effective Global Action, University of California at Berkeley, Berkeley, CA
@@ -126,7 +126,7 @@ I am a strong believer in the power of diversity, equity, and inclusion, and hav
 
 ### 経歴
 
-- 経済協力開発機構（OECD）、雇用労働社会政策局 保健医療課、研究インターン、於パリ
+- 経済協力開発機構（OECD）、雇用労働社会政策局 保健医療課、研究インターン/コンサルタント、於パリ
 - マサチューセッツ総合病院、Medical Practice Evaluation Center、特任研究員、於ボストン
 - 国際食料政策研究所（IFPRI）、研究コンサルタント
 - カリフォルニア大学バークレー校、Center for Effective Global Action、大学院研究生

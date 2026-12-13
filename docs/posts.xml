@@ -38,6 +38,7 @@
 <p>On April 29, 2026, I presented this talk on Japan’s health insurance system and reimbursement for AI medical devices at <a href="https://sop.washington.edu/choice/seminars-events/choice-graduate-seminar/">the CHOICE Graduate Seminar, University of Washington</a>.</p>
 <p>The talk walks through three parts: an overview of how Japan’s public health insurance system is structured and financed, how medical services, drugs, and devices are approved and priced under the national fee schedule, and how AI medical devices fit or struggle to fit into that existing framework.</p>
 <p>Japan provides near-universal health coverage, but an aging population and shrinking workforce are putting growing pressure on its sustainability. AI medical devices are emerging as a potential tool to ease labor shortages in healthcare, but their intangible and evolving nature makes them hard to evaluate under a system built for fixed-price drugs and devices. Drawing on two real use cases, I discussed how regulators and payers are currently improvising solutions, and where the open questions remain.</p>
+<p><em>Data and figures reflect the status as of the date of presentation. Please refer to the latest sources for current information.</em></p>
 <p><object data="JapanHealthInsurance.pdf" type="application/pdf" width="100%" height="500"><a href="JapanHealthInsurance.pdf" download="">Download PDF file.</a></object></p>
 <!--Include social share buttons-->
 <!-- 
@@ -131,6 +132,7 @@ edited by G. Bennett and E. Goodall. Cham: Palgrave Macmillan. <a href="https://
 <p>On April 19, 2025, I presented this talk on Decision Science at the <a href="https://www.boston-researchers.jp/lecture/2025.php">Boston Japanese Researchers Forum</a>.</p>
 <p>The talk walks through three parts: what Decision Science is and the eight-step process used to analyze decisions, a hands-on example applying that process to a simple everyday choice, and real-world use cases showing how this approach has shaped national screening guidelines, vaccine recommendations, and drug pricing.</p>
 <p>Decision Science integrates economics, statistics, and behavioral science to support choices under uncertainty by explicitly weighing effects, costs, and the risk involved. Rather than relying on intuition alone, it builds simulation models including decision trees, Markov models, and others, which estimate outcomes like QALYs (quality-adjusted life years) and compare options using cost-effectiveness analysis. I worked through a flight-seat-class example step by step, including an audience exercise to elicit utility values, then showed how the same logic underlies decisions made by the USPSTF, the CDC’s ACIP, and Japan’s drug-pricing system. I closed by discussing where this approach runs into real limits when assumptions drive results, when utility is hard to measure, and when economic efficiency is not the right yardstick at all.</p>
+<p><em>Data and figures reflect the status as of the date of presentation. Please refer to the latest sources for current information.</em></p>
 <p><object data="DecisionScience_En.pdf" type="application/pdf" width="100%" height="500"><a href="DecisionScience_En.pdf" download="">Download PDF file.</a></object></p>
 <!--Include social share buttons-->
 <!-- 
@@ -163,6 +165,7 @@ https://quarto.org/docs/authoring/includes.html
 <p>2025年4月19日、<a href="https://www.boston-researchers.jp/lecture/2025.php">ボストン日本人研究者交流会</a>にて、意思決定科学をテーマに発表を行いました。</p>
 <p>発表は三部構成です。１）八段階の分析プロセスに基づく意思決定科学の概論、２）その分析手法を日常のシンプルな選択に当てはめた例、３）国のスクリーニングガイドライン、ワクチン接種スケジュール、薬価設定にこの手法がどう活かされているかを示す事例紹介、という流れです。</p>
 <p>意思決定科学とは、経済学・統計学・行動科学を統合し、効果・費用・リスクを明示的に比較することで、不確実性の下での意思決定を支援する分野です。直感だけに頼るのではなく、意思決定木モデル（decision tree）やマルコフモデルといったシミュレーションモデルを構築し、QALY（質調整生存年）などのアウトカムを推計したうえで、費用対効果分析によって選択肢を比較します。発表では、飛行機の座席クラス選びを題材に、聴衆自身に効用値を答えてもらう演習を交えながら段階的に解説し、同じロジックが米国予防医療専門委員会（USPSTF）、米国CDCのACIP（予防接種諮問委員会）、そして日本の薬価制度における意思決定の根底にもあることを示しました。最後に、前提が結果を大きく左右してしまう場合、効用の測定が難しい場合、そしてそもそも経済効率性が適切な尺度ではない場合など、この手法が実際に直面する限界にも触れました。</p>
+<p><em>本資料の情報は発表時点のものであり、現在は変更されている可能性があります。</em></p>
 <p><object data="DecisionScience_Ja.pdf" type="application/pdf" width="100%" height="500"><a href="DecisionScience_Ja.pdf" download="">Download PDF file.</a></object></p>
 <!--Include social share buttons-->
 <!-- 
